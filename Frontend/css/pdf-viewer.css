@@ -1216,3 +1216,8 @@ button.study-feature-card:hover {
         margin-bottom: 0;
     }
 }
+@media (max-width: 576px) {
+    #article11-5 {
+        padding-bottom: 20px !important;
+    }
+}
