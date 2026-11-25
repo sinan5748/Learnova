@@ -67,21 +67,15 @@ pdfInput.addEventListener("change", async function () {
 
         document.getElementById("pdfText").textContent = result.text;
 
-        // Open the tool selected before uploading
-        if (pendingTool) {
+       
+        // After successful upload, return to the feature cards
+        pendingTool = null;
 
-            const toolToOpen = pendingTool;
-            pendingTool = null;
+        document.getElementById("features034-4").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
 
-            openTool(toolToOpen);
-
-        } else {
-
-            document.getElementById("pdfViewer").scrollIntoView({
-                behavior: "smooth"
-            });
-
-        }
 
     } catch (error) {
         alert("Upload failed: " + error.message);
